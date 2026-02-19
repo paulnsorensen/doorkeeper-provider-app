@@ -1,19 +1,19 @@
 source 'http://rubygems.org'
 
-gem 'rails', '3.1.10'
+gem 'rails', '8.1.2'
 gem 'jquery-rails'
 gem 'devise'
-gem 'doorkeeper', '0.5.0.rc1'
+gem 'doorkeeper', '5.8.2'
 gem 'faker'
 
 gem 'coderay', '~> 0.9.8'
-gem 'redcarpet', '2.0.0b5'
+gem 'redcarpet', '3.5.1'
 
 # gem 'pg', :group => :production
 
 group :assets do
-  gem 'sass-rails',   '~> 3.1.4'
-  gem 'coffee-rails', '~> 3.1.1'
+  gem 'sass-rails',   '~> 6.0.0'
+  gem 'coffee-rails', '~> 5.0.0'
   gem 'uglifier', '>= 1.0.3'
 end
 
